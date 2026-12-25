@@ -1,0 +1,274 @@
+{
+    "org": "Royal-Technologies",
+    "pagesBase": "https://royal-technologies.github.io",
+    "githubBase": "https://github.com/Royal-Technologies",
+    "categories": [
+        "All",
+        "CSS & Design",
+        "SVG & Maps",
+        "Utilities",
+        "Generators",
+        "Developer",
+        "Knowledge"
+    ],
+    "tools": [
+        {
+            "name": "CSS Box Shadow",
+            "repo": "CSS-Box-Shadow",
+            "cat": "CSS & Design",
+            "icon": "🎨",
+            "desc": "Modern multi-layer CSS box-shadow studio with live preview and instant copy."
+        },
+        {
+            "name": "CSS Blob Generator",
+            "repo": "css-blob-generator",
+            "cat": "CSS & Design",
+            "icon": "🫧",
+            "desc": "Organic 8-point border-radius generator with gradients, randomize, and Copy CSS."
+        },
+        {
+            "name": "Fancy Border Radius",
+            "repo": "fancy-border-radius",
+            "cat": "CSS & Design",
+            "icon": "⬡",
+            "desc": "Visual generator for organic CSS border-radius shapes."
+        },
+        {
+            "name": "CSS clip-path Maker",
+            "repo": "css-clip-path-maker",
+            "cat": "CSS & Design",
+            "icon": "✂️",
+            "desc": "Interactive polygon, circle, ellipse, and inset CSS clip-path editor."
+        },
+        {
+            "name": "Clippy",
+            "repo": "clippy",
+            "cat": "CSS & Design",
+            "icon": "📐",
+            "desc": "Classic clip-path maker with presets for modern CSS layouts."
+        },
+        {
+            "name": "MaskCurver",
+            "repo": "mask-curver",
+            "cat": "CSS & Design",
+            "icon": "🧩",
+            "desc": "SVG mask generator with curved and inverted corner presets."
+        },
+        {
+            "name": "Motion Path Maker",
+            "repo": "Motion-Path-Maker",
+            "cat": "CSS & Design",
+            "icon": "🚀",
+            "desc": "Drag points and handles on an SVG path to edit animation curves."
+        },
+        {
+            "name": "Particles Generator",
+            "repo": "Particles-Generator",
+            "cat": "CSS & Design",
+            "icon": "✨",
+            "desc": "Interactive tsParticles background config generator."
+        },
+        {
+            "name": "Bangladesh Division Map",
+            "repo": "division-svg-map",
+            "cat": "SVG & Maps",
+            "icon": "🗺️",
+            "desc": "Interactive 8-division SVG map with English/বাংলা details, dark mode, and SVG export."
+        },
+        {
+            "name": "Bangladesh 64 Districts Map",
+            "repo": "bangladesh-svg-map",
+            "cat": "SVG & Maps",
+            "icon": "📍",
+            "desc": "Full 64-district vector map with division filters, label toggle, and SVG export."
+        },
+        {
+            "name": "Google Font to SVG Path",
+            "repo": "google-font-to-svg-path",
+            "cat": "SVG & Maps",
+            "icon": "🔤",
+            "desc": "Convert Google Fonts or uploaded fonts into clean SVG paths and DXF."
+        },
+        {
+            "name": "Branches Locator",
+            "repo": "Branches-Locator",
+            "cat": "SVG & Maps",
+            "icon": "🏢",
+            "desc": "Interactive nationwide branch locator interface."
+        },
+        {
+            "name": "Store Locator",
+            "repo": "Store-Locator",
+            "cat": "SVG & Maps",
+            "icon": "🛍️",
+            "desc": "Store and showroom finder template with clean UI."
+        },
+        {
+            "name": "Number Cleaner Pro",
+            "repo": "Number-Cleaner-Pro",
+            "cat": "Utilities",
+            "icon": "📱",
+            "desc": "Clean, normalize (+880), validate, and deduplicate Bangladesh phone numbers."
+        },
+        {
+            "name": "AI Label Remover",
+            "repo": "ai-label-remover",
+            "cat": "Utilities",
+            "icon": "🧹",
+            "desc": "Remove AI metadata and labels from images 100% client-side in your browser."
+        },
+        {
+            "name": "Multi URL Opener",
+            "repo": "Multi-URL-Opener",
+            "cat": "Utilities",
+            "icon": "🔗",
+            "desc": "Open multiple links simultaneously in browser tabs with one click."
+        },
+        {
+            "name": "Responsinator",
+            "repo": "responsinator",
+            "cat": "Utilities",
+            "icon": "📲",
+            "desc": "Preview how any website looks across desktop, tablet, and mobile screen sizes."
+        },
+        {
+            "name": "Bangla Fonts Library",
+            "repo": "bangla-fonts",
+            "cat": "Utilities",
+            "icon": "🖋️",
+            "desc": "Browse, preview, and test popular Bangla web fonts."
+        },
+        {
+            "name": "Passport Photo Print",
+            "repo": "passportphotoprint",
+            "cat": "Utilities",
+            "icon": "🪪",
+            "desc": "Arrange passport-size photos onto printable sheets right in the browser."
+        },
+        {
+            "name": "Form 13 Voter Migration",
+            "repo": "form-13-voter-migration",
+            "cat": "Utilities",
+            "icon": "📝",
+            "desc": "Prepare Bangladesh voter area migration Form-13 easily."
+        },
+        {
+            "name": "Prottoyonpotro Maker",
+            "repo": "Prottoyonpotro",
+            "cat": "Utilities",
+            "icon": "📄",
+            "desc": "Create formatted Bangla certificate (প্রত্যয়নপত্র) documents online."
+        },
+        {
+            "name": "RoyalQR Studio",
+            "repo": "RoyalQR",
+            "cat": "Generators",
+            "icon": "▣",
+            "desc": "Custom QR code studio with gradients, logos, frames, Wi-Fi, and vCard support."
+        },
+        {
+            "name": "Photo Card Generator",
+            "repo": "photocardcenerator",
+            "cat": "Generators",
+            "icon": "🖼️",
+            "desc": "Design shareable news and social media photo cards directly in browser."
+        },
+        {
+            "name": "Student ID Card Generator",
+            "repo": "idcardcenerator",
+            "cat": "Generators",
+            "icon": "🎓",
+            "desc": "Generate clean student ID cards quickly with instant export."
+        },
+        {
+            "name": "Number Plate Generator",
+            "repo": "NumberPlate",
+            "cat": "Generators",
+            "icon": "🚗",
+            "desc": "Bangladesh vehicle number plate mockup generator."
+        },
+        {
+            "name": "Puzzle PNG Generator",
+            "repo": "Puzzle",
+            "cat": "Generators",
+            "icon": "🧩",
+            "desc": "Create bright puzzle PNG graphics for print or web."
+        },
+        {
+            "name": "Sudoku Puzzle Generator",
+            "repo": "Sudoku-Puzzle-Generator",
+            "cat": "Generators",
+            "icon": "🔢",
+            "desc": "Generate playable and printable Sudoku puzzles."
+        },
+        {
+            "name": "Magic Square Generator",
+            "repo": "magic-square",
+            "cat": "Generators",
+            "icon": "🧮",
+            "desc": "Explore Srinivasa Ramanujan's 4×4 birthday magic square for any date."
+        },
+        {
+            "name": "Royal News Ticker",
+            "repo": "royal-news-ticker",
+            "cat": "Developer",
+            "icon": "📰",
+            "desc": "Lightweight jQuery news ticker with marquee, typewriter, slide modes, themes & docs."
+        },
+        {
+            "name": "RoyalAlert",
+            "repo": "RoyalAlert",
+            "cat": "Developer",
+            "icon": "🔔",
+            "desc": "Zero-dependency modern Vanilla JS alerts, dialogs, and toast notifications."
+        },
+        {
+            "name": "Web Dev Software List",
+            "repo": "webdevelopmentsoftware",
+            "cat": "Developer",
+            "icon": "💻",
+            "desc": "Curated directory of essential web development software & tools."
+        },
+        {
+            "name": "Royal Noor",
+            "repo": "Royal-Noor",
+            "cat": "Knowledge",
+            "icon": "🌙",
+            "desc": "Daily Islamic reminders, duas, and spiritual companion."
+        },
+        {
+            "name": "Islamic History",
+            "repo": "Islamic-History",
+            "cat": "Knowledge",
+            "icon": "📜",
+            "desc": "Timeline and articles covering major events in Islamic history."
+        },
+        {
+            "name": "Royal History",
+            "repo": "Royal-History",
+            "cat": "Knowledge",
+            "icon": "🕰️",
+            "desc": "Notable historical events that happened on this day."
+        },
+        {
+            "name": "Royal Today",
+            "repo": "Royal-Today",
+            "cat": "Knowledge",
+            "icon": "📅",
+            "desc": "Daily overview of date, day highlights, and useful quick facts."
+        }
+    ],
+    "wpPlugins": [
+        "BD-Cities-for-WooCommerce",
+        "Royal-3-Level-States-for-Woocommerce",
+        "royal-carrybee",
+        "royal-doctors-serial",
+        "royal-donation",
+        "royal-draft-publisher",
+        "Royal-Lead-Manager",
+        "royal-personal-finance",
+        "royal-recruitpress",
+        "royal-smtp",
+        "royal-woo2pdf"
+    ]
+}
