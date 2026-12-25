@@ -65,6 +65,24 @@
             </div>
             <div class="wp-grid" id="wp-grid"></div>
         </section>
+
+        <section class="container embed-section" id="embed">
+            <div class="section-head">
+                <h2>Embed This Directory</h2>
+                <p>Paste this self-contained snippet into any WordPress <strong>Custom HTML</strong> block, Elementor widget, or HTML page. It auto-syncs live from <code>tools.json</code>.</p>
+            </div>
+            <div class="embed-card">
+                <div class="embed-toolbar">
+                    <div class="embed-meta">
+                        <span class="embed-pill">Auto-Synced</span>
+                        <a href="./tools.json" target="_blank" rel="noopener noreferrer" class="embed-json-link">View tools.json &nearr;</a>
+                    </div>
+                    <button type="button" id="copy-embed-btn" class="card-btn card-btn-primary copy-embed-btn">Copy Embed Code</button>
+                </div>
+                <pre class="embed-pre"><code id="embed-code"></code></pre>
+                <p class="embed-note">All styles are scoped inside <code>.rt-ft</code> so it will not affect your website header, footer, or theme layout.</p>
+            </div>
+        </section>
     </main>
 
     <footer class="site-footer">
