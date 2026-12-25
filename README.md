@@ -1,6 +1,6 @@
 # Royal Technologies — Free Tools Directory
 
-A central hub and documentation index for all **35 free browser-based tools** and **11 open-source WordPress plugins** developed by [Royal Technologies](https://www.royaltechbd.com/).
+A central hub and documentation index for all **35 free browser-based tools** and **10 open-source WordPress plugins** developed by [Royal Technologies](https://www.royaltechbd.com/).
 
 - **Interactive Portal (GitHub Pages):** https://royal-technologies.github.io/free-tools/
 - **Official Website Directory:** https://www.royaltechbd.com/free-tools/
@@ -78,7 +78,6 @@ A central hub and documentation index for all **35 free browser-based tools** an
 ## Open-Source WordPress Plugins
 
 - [BD-Cities-for-WooCommerce](https://github.com/Royal-Technologies/BD-Cities-for-WooCommerce)
-- [Royal-3-Level-States-for-Woocommerce](https://github.com/Royal-Technologies/Royal-3-Level-States-for-Woocommerce)
 - [royal-carrybee](https://github.com/Royal-Technologies/royal-carrybee)
 - [royal-doctors-serial](https://github.com/Royal-Technologies/royal-doctors-serial)
 - [royal-donation](https://github.com/Royal-Technologies/royal-donation)
