@@ -23,14 +23,14 @@
             "name": "CSS Blob Generator",
             "repo": "css-blob-generator",
             "cat": "CSS & Design",
-            "icon": "🫧",
+            "icon": "💧",
             "desc": "Organic 8-point border-radius generator with gradients, randomize, and Copy CSS."
         },
         {
             "name": "Fancy Border Radius",
             "repo": "fancy-border-radius",
             "cat": "CSS & Design",
-            "icon": "⬡",
+            "icon": "🔷",
             "desc": "Visual generator for organic CSS border-radius shapes."
         },
         {
@@ -142,7 +142,7 @@
             "name": "Passport Photo Print",
             "repo": "passportphotoprint",
             "cat": "Utilities",
-            "icon": "🪪",
+            "icon": "📸",
             "desc": "Arrange passport-size photos onto printable sheets right in the browser."
         },
         {
@@ -163,7 +163,7 @@
             "name": "RoyalQR Studio",
             "repo": "RoyalQR",
             "cat": "Generators",
-            "icon": "▣",
+            "icon": "🔳",
             "desc": "Custom QR code studio with gradients, logos, frames, Wi-Fi, and vCard support."
         },
         {
