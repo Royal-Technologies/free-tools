@@ -284,6 +284,111 @@
             "cat": "Knowledge",
             "icon": "📅",
             "desc": "Daily overview of date, day highlights, and useful quick facts."
+        },
+        {
+            "name": "DNS Lookup (DoH)",
+            "repo": "dns-lookup",
+            "cat": "Utilities",
+            "icon": "🌐",
+            "desc": "DNS-over-HTTPS record lookup (A, AAAA, MX, TXT, NS, CNAME, SOA) with SPF, DMARC & DKIM email security checks."
+        },
+        {
+            "name": "PDF Studio",
+            "repo": "pdf-studio",
+            "cat": "Utilities",
+            "icon": "📄",
+            "desc": "100% client-side PDF toolkit: Merge, Split, Rotate, Reorder, Images to PDF, and PDF to Images."
+        },
+        {
+            "name": "Bijoy ↔ Unicode Converter",
+            "repo": "bijoy-unicode-converter",
+            "cat": "Utilities",
+            "icon": "🇧🇩",
+            "desc": "Bidirectional Bijoy (ANSI/SutonnyMJ) and Unicode Bengali converter with digit converter and text cleaner."
+        },
+        {
+            "name": "Bangladesh Land Area Converter",
+            "repo": "land-area-converter",
+            "cat": "Utilities",
+            "icon": "📏",
+            "desc": "Convert Shotok, Katha, Bigha, Acre, Kani, Gonda, calculate plot area, and split Hisya shares."
+        },
+        {
+            "name": "Invoice & Receipt Generator",
+            "repo": "invoice-generator",
+            "cat": "Generators",
+            "icon": "🧾",
+            "desc": "Bilingual English & বাংলা Invoice, Quotation & Money Receipt generator with BDT/USD and A4 PDF print."
+        },
+        {
+            "name": "Image Studio",
+            "repo": "image-studio",
+            "cat": "Utilities",
+            "icon": "🖼️",
+            "desc": "Batch image compressor, resizer, WebP converter, ZIP download & lossless JPEG EXIF cleaner."
+        },
+        {
+            "name": "Taka in Words & Cheque Helper",
+            "repo": "taka-in-words",
+            "cat": "Utilities",
+            "icon": "৳",
+            "desc": "Convert amounts to Bangla & English words (Lakh/Crore & Million) with Bangladeshi bank cheque print preview."
+        },
+        {
+            "name": "Age, EMI, FDR/DPS & BMI Calculator",
+            "repo": "finance-age-calculator",
+            "cat": "Utilities",
+            "icon": "🧮",
+            "desc": "Bilingual exact age (job-form cutoff), Loan/EMI amortization, FDR/DPS with BD tax & BMI calculator."
+        },
+        {
+            "name": "Zakat Calculator",
+            "repo": "zakat-calculator",
+            "cat": "Utilities",
+            "icon": "🕌",
+            "desc": "Bilingual Zakat calculator with Silver/Gold Nisab, Vori/Gram pricing, liabilities & print report."
+        },
+        {
+            "name": "WhatsApp Link & QR Generator",
+            "repo": "whatsapp-link-generator",
+            "cat": "Generators",
+            "icon": "💬",
+            "desc": "Create wa.me direct links, HTML chat buttons & custom SVG/PNG QR codes with BD +880 smart formatting."
+        },
+        {
+            "name": "JSON & CSV Toolkit",
+            "repo": "json-csv-toolkit",
+            "cat": "Developer",
+            "icon": "🗂️",
+            "desc": "Format, validate, minify, explore JSON tree, and convert bidirectionally between JSON & RFC-4180 CSV."
+        },
+        {
+            "name": "Text & Code Diff Checker",
+            "repo": "text-diff-checker",
+            "cat": "Developer",
+            "icon": "🔀",
+            "desc": "LCS line-by-line and inline word-level diff checker with Split/Unified views and .diff patch export."
+        },
+        {
+            "name": "Password & Crypto Tools",
+            "repo": "password-crypto-tools",
+            "cat": "Developer",
+            "icon": "🔐",
+            "desc": "Password/passphrase generator, SHA/MD5 hash & file checksum, UTF-8 Base64/URL encoder & JWT decoder."
+        },
+        {
+            "name": "SEO Meta & Schema Generator",
+            "repo": "seo-meta-generator",
+            "cat": "Generators",
+            "icon": "🔎",
+            "desc": "Generate Meta/Open Graph tags, JSON-LD Schema, robots.txt & .htaccess with live SERP & social previews."
+        },
+        {
+            "name": "CSS Layout Studio",
+            "repo": "css-layout-studio",
+            "cat": "CSS & Design",
+            "icon": "🧱",
+            "desc": "Visual CSS Grid builder, Flexbox playground, Glassmorphism generator & WCAG 2.1 contrast checker."
         }
     ],
     "wpPlugins": [
