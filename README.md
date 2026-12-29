@@ -1,6 +1,6 @@
 # Royal Technologies — Free Tools Directory
 
-A central hub and documentation index for all **36 free browser-based tools** and **10 open-source WordPress plugins** developed by [Royal Technologies](https://www.royaltechbd.com/).
+A central hub and documentation index for all **39 free browser-based tools** and **10 open-source WordPress plugins** developed by [Royal Technologies](https://www.royaltechbd.com/).
 
 - **Interactive Portal (GitHub Pages):** https://royal-technologies.github.io/free-tools/
 - **Official Website Directory:** https://www.royaltechbd.com/free-tools/
@@ -43,6 +43,9 @@ A central hub and documentation index for all **36 free browser-based tools** an
 | Passport Photo Print | [Open](https://royal-technologies.github.io/passportphotoprint/) | [GitHub](https://github.com/Royal-Technologies/passportphotoprint) | Printable passport photo sheet maker |
 | Form 13 Voter Migration | [Open](https://royal-technologies.github.io/form-13-voter-migration/) | [GitHub](https://github.com/Royal-Technologies/form-13-voter-migration) | Voter area migration Form-13 helper |
 | Prottoyonpotro Maker | [Open](https://royal-technologies.github.io/Prottoyonpotro/) | [GitHub](https://github.com/Royal-Technologies/Prottoyonpotro) | Bangla certificate generator |
+| WHOIS & RDAP Lookup | [Open](https://royal-technologies.github.io/whois/) | [GitHub](https://github.com/Royal-Technologies/whois) | Domain, IP & ASN RDAP lookup |
+| YouTube ID Extractor | [Open](https://royal-technologies.github.io/youtube-id-extractor/) | [GitHub](https://github.com/Royal-Technologies/youtube-id-extractor) | Extract YouTube Video IDs & thumbnails |
+| IP Location Lookup | [Open](https://royal-technologies.github.io/ip-location-lookup/) | [GitHub](https://github.com/Royal-Technologies/ip-location-lookup) | Keyless IPv4/IPv6 geolocation lookup |
 
 ## Generators
 

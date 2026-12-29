@@ -160,6 +160,27 @@
             "desc": "Create formatted Bangla certificate (প্রত্যয়নপত্র) documents online."
         },
         {
+            "name": "WHOIS & RDAP Lookup",
+            "repo": "whois",
+            "cat": "Utilities",
+            "icon": "🔎",
+            "desc": "Modern client-side RDAP lookup for domains, IPv4/IPv6, and ASN numbers."
+        },
+        {
+            "name": "YouTube ID Extractor",
+            "repo": "youtube-id-extractor",
+            "cat": "Utilities",
+            "icon": "▶️",
+            "desc": "Extract 11-char YouTube Video IDs, timestamps & thumbnails from any URL or embed code."
+        },
+        {
+            "name": "IP Location Lookup",
+            "repo": "ip-location-lookup",
+            "cat": "Utilities",
+            "icon": "🌍",
+            "desc": "Keyless IPv4/IPv6 geolocation lookup with optional Cloudflare Worker proxy support."
+        },
+        {
             "name": "RoyalQR Studio",
             "repo": "RoyalQR",
             "cat": "Generators",
