@@ -167,6 +167,13 @@
             "desc": "Custom QR code studio with gradients, logos, frames, Wi-Fi, and vCard support."
         },
         {
+            "name": "News Photo Card Generator",
+            "repo": "newsphotocard",
+            "cat": "Generators",
+            "icon": "🗞️",
+            "desc": "Create social media news photo cards with 15 Bangla & English templates, logos & ad banners."
+        },
+        {
             "name": "Photo Card Generator",
             "repo": "photocardcenerator",
             "cat": "Generators",

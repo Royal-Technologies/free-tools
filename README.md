@@ -1,6 +1,6 @@
 # Royal Technologies — Free Tools Directory
 
-A central hub and documentation index for all **35 free browser-based tools** and **10 open-source WordPress plugins** developed by [Royal Technologies](https://www.royaltechbd.com/).
+A central hub and documentation index for all **36 free browser-based tools** and **10 open-source WordPress plugins** developed by [Royal Technologies](https://www.royaltechbd.com/).
 
 - **Interactive Portal (GitHub Pages):** https://royal-technologies.github.io/free-tools/
 - **Official Website Directory:** https://www.royaltechbd.com/free-tools/
@@ -49,6 +49,7 @@ A central hub and documentation index for all **35 free browser-based tools** an
 | Tool | Live Demo | Source | Description |
 | --- | --- | --- | --- |
 | RoyalQR Studio | [Open](https://royal-technologies.github.io/RoyalQR/) | [GitHub](https://github.com/Royal-Technologies/RoyalQR) | Custom QR code generator with logos & gradients |
+| News Photo Card Generator | [Open](https://royal-technologies.github.io/newsphotocard/) | [GitHub](https://github.com/Royal-Technologies/newsphotocard) | 15-template news photo card studio |
 | Photo Card Generator | [Open](https://royal-technologies.github.io/photocardcenerator/) | [GitHub](https://github.com/Royal-Technologies/photocardcenerator) | Social & news photo card maker |
 | Student ID Card Generator | [Open](https://royal-technologies.github.io/idcardcenerator/) | [GitHub](https://github.com/Royal-Technologies/idcardcenerator) | Quick student ID card builder |
 | Number Plate Generator | [Open](https://royal-technologies.github.io/NumberPlate/) | [GitHub](https://github.com/Royal-Technologies/NumberPlate) | Bangladesh vehicle plate mockup generator |
